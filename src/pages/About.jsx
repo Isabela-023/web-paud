@@ -1,3 +1,5 @@
+import strukturOrganisasi from '../assets/images/struktur-organisasi.svg'
+
 export default function About() {
     return (
         <>
@@ -54,6 +56,18 @@ export default function About() {
                         <div className="bg-purple-50 p-8 rounded-lg">
                             <div className="text-4xl font-bold text-purple-600 mb-2">10+</div>
                             <p className="text-gray-600">Staff Profesional</p>
+                        </div>
+                    </div>
+
+                    {/* Struktur Organisasi Section */}
+                    <div className="py-16 border-t border-gray-200">
+                        <h2 className="text-4xl font-bold text-gray-900 mb-8 text-center">Struktur Organisasi</h2>
+                        <div className="flex justify-center">
+                            <img
+                                src={strukturOrganisasi}
+                                alt="Struktur Organisasi PKG PAUD Minut"
+                                className="max-w-full h-auto"
+                            />
                         </div>
                     </div>
                 </div>
